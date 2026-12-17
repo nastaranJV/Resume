@@ -9,10 +9,10 @@ A personal resume website built with HTML5 and CSS3 to showcase my profile, tech
 🌐 **Live Demo:** [View My Resume](https://nastaranjv.github.io/Resume/)
 
 <br>
+<br>
 
 ## 📸 Project Preview
 
-<p align="center">
 
 ![Personal Resume Website](resume-preview.png)
 
