@@ -115,16 +115,16 @@ nav a:hover {
 
 /* پروفایل */
 
-.profile {
+#profile {
     text-align: center;
 }
 
-.profile h3 {
+#profile h3 {
     font-size: 25px;
     margin-bottom: 5px;
 }
 
-.profile h4 {
+#profile h4 {
     color: #36d6d0;
     font-size: 18px;
     margin-bottom: 15px;
@@ -172,11 +172,11 @@ nav a:hover {
 
 /* مهارت ها */
 
-.skills ul {
+#skills ul {
     padding-right: 25px;
 }
 
-.skills li {
+#skills li {
     color: #d1d5db;
     margin-bottom: 10px;
 }
@@ -211,12 +211,12 @@ li a{
 
 /* لینک های ارتباطی */
 
-.contact a {
+#contact a {
     color: #36d6d0;
     text-decoration: none;
 }
 
-.contact p {
+#contact p {
     margin-bottom: 12px;
 }
 
