@@ -13,8 +13,8 @@ A personal resume website built with HTML5 and CSS3 to showcase my profile, tech
 ## 📸 Project Preview
 
 <p align="center">
-  <img src="resume-preview.png" alt="Personal Resume Website" width="850">
-</p>
+
+![Personal Resume Website](resume-preview.png)
 
 ## ✨ Features
 
